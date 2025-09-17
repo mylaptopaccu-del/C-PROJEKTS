@@ -1,0 +1,6 @@
+﻿Build started at 11:33...
+1>------ Build started: Project: Circle Area Along the Circumference, Configuration: Debug x64 ------
+1>Circle Area Along the Circumference.cpp
+1>Circle Area Along the Circumference.vcxproj -> C:\Users\Pc\source\repos\Circle Area Along the Circumference\x64\Debug\Circle Area Along the Circumference.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 11:33 and took 02.906 seconds ==========

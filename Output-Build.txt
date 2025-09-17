@@ -1,0 +1,14 @@
+﻿Build started at 22:19...
+1>------ Build started: Project: arrays and struct, Configuration: Debug x64 ------
+1>arrays and struct.cpp
+1>C:\Users\Pc\source\repos\arrays and struct\arrays and struct\arrays and struct.h(4,8): error C3861: 'read': identifier not found
+1>(compiling source file 'arrays%20and%20struct.cpp')
+1>C:\Users\Pc\source\repos\arrays and struct\arrays and struct\arrays and struct.h(4,2): error C3861: 'print': identifier not found
+1>(compiling source file 'arrays%20and%20struct.cpp')
+1>C:\Users\Pc\source\repos\arrays and struct\arrays and struct\arrays and struct.cpp(32,5): error C2084: function 'int main(void)' already has a body
+1>    C:\Users\Pc\source\repos\arrays and struct\arrays and struct\arrays and struct.h(1,5):
+1>    see previous definition of 'main'
+1>C:\Users\Pc\source\repos\arrays and struct\arrays and struct\arrays and struct.cpp(33,5): warning C4551: function call missing argument list
+1>Done building project "arrays and struct.vcxproj" -- FAILED.
+========== Build: 0 succeeded, 1 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 22:19 and took 01.739 seconds ==========

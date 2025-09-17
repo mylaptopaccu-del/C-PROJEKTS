@@ -1,0 +1,6 @@
+﻿Build started at 12:48...
+1>------ Build started: Project: triangle area, Configuration: Debug x64 ------
+1>triangle area.cpp
+1>triangle area.vcxproj -> C:\Users\Pc\source\repos\triangle area\x64\Debug\triangle area.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 12:48 and took 04.211 seconds ==========

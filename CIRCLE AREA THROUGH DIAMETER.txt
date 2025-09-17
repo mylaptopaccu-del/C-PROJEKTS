@@ -1,0 +1,6 @@
+﻿Build started at 16:10...
+1>------ Build started: Project: circle area Diameter, Configuration: Debug x64 ------
+1>circle area Diameter.cpp
+1>circle area Diameter.vcxproj -> C:\Users\Pc\source\repos\circle area Diameter\x64\Debug\circle area Diameter.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 16:10 and took 03.051 seconds ==========

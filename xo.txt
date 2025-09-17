@@ -1,0 +1,6 @@
+﻿Build started at 11:02...
+1>------ Build started: Project: xo, Configuration: Debug x64 ------
+1>xo.cpp
+1>xo.vcxproj -> C:\Users\Pc\source\repos\xo\x64\Debug\xo.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 11:02 and took 02.858 seconds ==========

@@ -1,0 +1,8 @@
+﻿Build started at 15:32...
+1>------ Build started: Project: hired and rejected plus recommandation hhh, Configuration: Debug x64 ------
+1>hired and rejected plus recommandation hhh.cpp
+1>C:\Users\Pc\source\repos\hired and rejected plus recommandation hhh\hired and rejected plus recommandation hhh\hired and rejected plus recommandation hhh.cpp(42,12): warning C4101: 'inf': unreferenced local variable
+1>hired and rejected plus recommandation hhh.vcxproj -> C:\Users\Pc\source\repos\hired and rejected plus recommandation hhh\x64\Debug\hired and rejected plus recommandation hhh.exe
+1>Done building project "hired and rejected plus recommandation hhh.vcxproj".
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 15:32 and took 02.671 seconds ==========

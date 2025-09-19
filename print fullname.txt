@@ -1,0 +1,6 @@
+﻿Build started at 15:48...
+1>------ Build started: Project: حقهىف بعممىشةث, Configuration: Debug x64 ------
+1>حقهىف بعممىشةث.cpp
+1>حقهىف بعممىشةث.vcxproj -> C:\Users\Pc\source\repos\حقهىف بعممىشةث\x64\Debug\حقهىف بعممىشةث.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 15:48 and took 02.271 seconds ==========

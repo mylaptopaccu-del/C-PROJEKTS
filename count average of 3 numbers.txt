@@ -1,0 +1,6 @@
+﻿Build started at 15:18...
+1>------ Build started: Project: count 3 number average PASS OR REJECT, Configuration: Debug x64 ------
+1>count 3 number average PASS OR REJECT.cpp
+1>count 3 number average PASS OR REJECT.vcxproj -> C:\Users\Pc\source\repos\count 3 number average PASS OR REJECT\x64\Debug\count 3 number average PASS OR REJECT.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 15:18 and took 04.375 seconds ==========
